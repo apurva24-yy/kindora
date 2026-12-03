@@ -1,0 +1,389 @@
+
+.impact-section {
+  padding: 85px 24px;
+  background: linear-gradient(
+    135deg,
+    #fcf5fb,
+    #f8f7ff,
+    #f5faf2
+  );
+  color: #594b62;
+}
+
+.impact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.impact-eyebrow {
+  display: inline-block;
+  background: #eee4f5;
+  color: #896ba0;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.impact-heading h2 {
+  font-size: clamp(30px, 5vw, 46px);
+  color: #735783;
+  margin: 18px 0 12px;
+}
+
+.impact-heading p {
+  color: #897b91;
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.impact-refresh {
+  margin-top: 20px;
+  padding: 10px 18px;
+  border: 1px solid #d9c8e5;
+  background: white;
+  border-radius: 25px;
+  color: #856b99;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.impact-refresh:hover {
+  background: #eee4f5;
+}
+
+.impact-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.impact-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.impact-stat-card {
+  padding: 28px 15px;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: transform 0.25s;
+}
+
+.impact-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.impact-stat-card.lavender {
+  background: #eee4f8;
+}
+
+.impact-stat-card.pink {
+  background: #f9e4eb;
+}
+
+.impact-stat-card.green {
+  background: #e5f0df;
+}
+
+.impact-stat-card.peach {
+  background: #fbe9dc;
+}
+
+.impact-stat-card.cream {
+  background: #f8f0d9;
+}
+
+.impact-stat-icon {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.impact-stat-card h3 {
+  font-size: 36px;
+  color: #6e557d;
+  margin: 0 0 8px;
+}
+
+.impact-stat-card p {
+  font-size: 13px;
+  color: #786a80;
+  margin: 0;
+  font-weight: 500;
+}
+
+.impact-charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.impact-chart-card {
+  background: white;
+  padding: 30px;
+  border-radius: 26px;
+  border: 1px solid #eee7f2;
+  box-shadow: 0 8px 30px rgba(103, 77, 124, 0.05);
+}
+
+.impact-chart-card h3 {
+  color: #745b85;
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.impact-chart-subtitle {
+  font-size: 13px;
+  color: #94869b;
+  margin: 0 0 24px;
+}
+
+.impact-ring {
+  width: 185px;
+  height: 185px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+}
+
+.impact-ring-inner {
+  width: 145px;
+  height: 145px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.impact-ring-inner strong {
+  font-size: 36px;
+  color: #876ba1;
+}
+
+.impact-ring-inner span {
+  font-size: 13px;
+  color: #9c8ca6;
+}
+
+.impact-ring-description {
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #8b7c94;
+}
+
+.impact-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.impact-category-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #756280;
+}
+
+.impact-bar-track {
+  height: 12px;
+  border-radius: 20px;
+  background: #f3eef5;
+  overflow: hidden;
+}
+
+.impact-bar-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+.impact-category small {
+  display: block;
+  margin-top: 5px;
+  color: #998ba0;
+  font-size: 11px;
+}
+
+.impact-monthly {
+  margin-bottom: 30px;
+}
+
+.impact-monthly-chart {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  padding: 20px 0;
+  overflow-x: auto;
+}
+
+.impact-month-column {
+  flex: 1;
+  min-width: 35px;
+  max-width: 75px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.impact-month-column strong {
+  color: #86699d;
+  font-size: 15px;
+}
+
+.impact-month-track {
+  height: 150px;
+  width: 100%;
+  background: #f6f0f8;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.impact-month-bar {
+  width: 100%;
+  background: linear-gradient(
+    to top,
+    #b49ace,
+    #dfc5e9
+  );
+  border-radius: 12px;
+  transition: height 0.6s ease;
+}
+
+.impact-month-column span {
+  color: #806d8c;
+  font-size: 12px;
+}
+
+.impact-month-column small {
+  color: #a99bae;
+  font-size: 10px;
+}
+
+.impact-bottom-note {
+  background: linear-gradient(
+    135deg,
+    #e9f2e4,
+    #f6edf9
+  );
+  border-radius: 28px;
+  padding: 38px 20px;
+  text-align: center;
+}
+
+.impact-bottom-note > span {
+  font-size: 35px;
+}
+
+.impact-bottom-note h3 {
+  font-size: 25px;
+  color: #73866e;
+  margin: 12px 0;
+}
+
+.impact-bottom-note p {
+  font-size: 14px;
+  color: #7c7f77;
+  line-height: 1.8;
+}
+
+.impact-bottom-note a {
+  display: inline-block;
+  margin-top: 12px;
+  background: #a6bca0;
+  color: #344a30;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.impact-message {
+  padding: 30px;
+  text-align: center;
+  color: #907b9c;
+}
+
+.impact-error {
+  background: #fce8e8;
+  color: #a94f5f;
+  border-radius: 18px;
+}
+
+.impact-error button {
+  border: 0;
+  border-radius: 15px;
+  padding: 10px 20px;
+  background: white;
+  cursor: pointer;
+  color: #a94f5f;
+}
+
+.impact-data-note {
+  text-align: center;
+  font-size: 11px;
+  color: #92869a;
+  margin-top: 20px;
+}
+
+@media (max-width: 1000px) {
+  .impact-stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .impact-section {
+    padding: 55px 16px;
+  }
+
+  .impact-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .impact-charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-chart-card {
+    padding: 22px;
+  }
+
+  .impact-stat-card {
+    padding: 22px 10px;
+  }
+
+  .impact-monthly-chart {
+    gap: 10px;
+  }
+
+  .impact-stat-card h3 {
+    font-size: 30px;
+  }
+}
