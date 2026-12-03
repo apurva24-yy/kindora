@@ -1,4 +1,4 @@
-
+﻿
 const express = require("express");
 const cors = require("cors");
 const jwt = require("jsonwebtoken");
@@ -17,7 +17,15 @@ const PORT = process.env.PORT || 5000;
 // MIDDLEWARE
 // =====================================
 
-app.use(cors());
+const allowedOrigins = [
+  "http://localhost:5173",
+  "http://127.0.0.1:5173",
+  process.env.CLIENT_URL
+].filter(Boolean);
+
+app.use(cors({
+  origin: allowedOrigins
+}));
 app.use(express.json());
 
 // Authentication routes
@@ -83,7 +91,7 @@ const validateId = (req, res, next) => {
 
 app.get("/", (req, res) => {
   res.json({
-    message: "Welcome to Kindora API 💗",
+    message: "Welcome to Kindora API ðŸ’—",
     status: "Running",
   });
 });
@@ -235,7 +243,7 @@ app.post("/api/items", protect, async (req, res) => {
     const savedItem = await newItem.save();
 
     res.status(201).json({
-      message: "Item shared successfully! 💗",
+      message: "Item shared successfully! ðŸ’—",
       item: savedItem,
     });
 
@@ -323,7 +331,7 @@ app.post(
       }
 
       res.status(200).json({
-        message: "Request sent successfully! 💌",
+        message: "Request sent successfully! ðŸ’Œ",
         item: updatedItem,
       });
 
@@ -371,7 +379,7 @@ app.put(
       }
 
       res.status(200).json({
-        message: "Request approved successfully! 💗",
+        message: "Request approved successfully! ðŸ’—",
         item: updatedItem,
       });
 
@@ -550,7 +558,7 @@ app.put(
       }
 
       res.status(200).json({
-        message: "Item updated successfully! 💗",
+        message: "Item updated successfully! ðŸ’—",
         item: updatedItem,
       });
 
@@ -803,3 +811,4 @@ const startServer = async () => {
 };
 
 startServer();
+
